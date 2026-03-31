@@ -1,0 +1,4 @@
+biopython>=1.79
+reportlab>=3.6
+pypdf>=3.0
+Pillow>=9.0
